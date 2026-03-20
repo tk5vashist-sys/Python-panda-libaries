@@ -1,34 +1,35 @@
-# 🤖 Simple Python Chatbot
+# 📊 Python Data Analysis and Visualization
 
-A basic chatbot built using Python that responds to user inputs with predefined replies.
+A Python program demonstrating basic usage of **NumPy**, **Pandas**, and **Matplotlib** for data analysis and visualization.
 
 ---
 
 ## 📌 Features
 
-* Responds to common messages like:
+* Perform numerical operations using NumPy
+* Handle and analyze data using Pandas
+* Visualize data using Matplotlib:
 
-  * Hello
-  * How are you
-  * Name
-  * Bye
-* Uses random responses for variety
-* Handles unknown inputs with default replies
-* Runs in a continuous loop until user exits
+  * Line Chart
+  * Bar Chart
+  * Scatter Plot
+  * Histogram
 
 ---
 
 ## 🛠️ Technologies Used
 
 * Python 🐍
-* `random` module
+* NumPy
+* Pandas
+* Matplotlib
 
 ---
 
 ## 📂 File Structure
 
-```
-Chatbott.py
+```id="q9b4hc"
+Age.py
 README.md
 ```
 
@@ -36,63 +37,71 @@ README.md
 
 ## ▶️ How to Run
 
-1. Make sure Python is installed on your system.
-2. Open terminal or command prompt.
-3. Run the file:
+1. Make sure Python is installed.
+2. Install required libraries (if not installed):
 
+```id="pymk9y"
+pip install numpy pandas matplotlib
 ```
-python Chatbott.py
-```
 
-4. Start chatting with the bot!
+3. Run the program:
 
----
-
-## 💬 How It Works
-
-* The chatbot checks user input against predefined keywords.
-* If a match is found, it gives a random response from the list.
-* If no match is found, it returns a default response.
-
----
-
-## 🧠 Predefined Commands
-
-| User Input  | Bot Response Example     |
-| ----------- | ------------------------ |
-| hello       | Hi there! / Hello!       |
-| how are you | I'm fine! / Doing great! |
-| name        | I am your chatbot!       |
-| bye         | Goodbye! / Take care!    |
-
----
-
-## 💡 Example
-
-```
-🤖 Chatbot: Hello! Type 'exit' to quit.
-
-You: hello
-🤖 Chatbot: Hi there!
-
-You: how are you
-🤖 Chatbot: Doing great!
-
-You: what is your name
-🤖 Chatbot: I am your chatbot!
-
-You: exit
-🤖 Chatbot: Goodbye!
+```id="2gr2in"
+python Age.py
 ```
 
 ---
 
-## ✨ Future Improvements
+## 📊 Program Overview
 
-* Add more intelligent responses (AI-based)
-* Use NLP libraries like `nltk` or `spaCy`
-* Add GUI using Tkinter
-* Add voice input/output
+### 🔢 NumPy Operations
 
+* Create array
+* Calculate:
 
-* Your Name
+  * Mean
+  * Sum
+  * Maximum
+  * Minimum
+* Reshape array into 2D
+
+---
+
+### 📁 Pandas Operations
+
+* Create DataFrame with:
+
+  * Name
+  * Marks
+  * Age
+* Perform:
+
+  * View data (`head()`)
+  * Get info (`info()`)
+  * Statistical summary (`describe()`)
+  * Filter data (Marks > 85)
+* Add new column (`Grade`)
+
+---
+
+### 📈 Data Visualization (Matplotlib)
+
+The program generates:
+
+* 📉 Line Chart → Students vs Marks
+* 📊 Bar Chart → Students vs Marks
+* 🔵 Scatter Plot → Age vs Marks
+* 📦 Histogram → Marks distribution
+
+---
+
+## 💡 Example Data
+
+```id="rbdb7o"
+Name   Marks   Age
+A      85      20
+B      90      21
+C      78      19
+D      92      22
+E      88      20
+```
